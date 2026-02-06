@@ -1,0 +1,7 @@
+{
+  "name": "LuxeMarket - AI Powered Retail",
+  "description": "A luxury, minimalist e-commerce platform featuring an AI Stylist and comprehensive product management system.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
